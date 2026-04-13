@@ -1,0 +1,8 @@
+node_modules/
+.worktrees/
+coverage/
+.pi/npm/
+.pi/superpowers-state.json
+bun.lockb
+dist/
+*.log
